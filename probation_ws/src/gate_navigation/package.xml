@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>gate_navigation</name>
+  <version>0.1.0</version>
+  <description>Gate navigation ROS2 package for autonomous underwater robot</description>
+  <maintainer email="jerryhu070808@gmail.com">jerryhu</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>vision_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>mavros_msgs</exec_depend>
+  <exec_depend>tf_transformations</exec_depend>
+</package>
